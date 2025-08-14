@@ -1,0 +1,76 @@
+{
+  "project_info": {
+    "project_number": "892236575166",
+    "project_id": "appbanhang-fc968",
+    "storage_bucket": "appbanhang-fc968.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892236575166:android:bb9fb311cfd72f72dc09ef",
+        "android_client_info": {
+          "package_name": "com.example.appbanhang"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892236575166-libfrp8ncbo5lgtc6mvpst2btfemjk69.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL0pWqbnB6culkR8_QBwimUWc-nKDqOhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892236575166-libfrp8ncbo5lgtc6mvpst2btfemjk69.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:892236575166:android:f4a21fdbc1c496a5dc09ef",
+        "android_client_info": {
+          "package_name": "com.example.manager.appbanhang"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "892236575166-c7ec1otrjftvuudj6t6cpc2rlueh5maa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.manager.appbanhang",
+            "certificate_hash": "294199857a92976c42b55c9f7f5a5859f77b6fa8"
+          }
+        },
+        {
+          "client_id": "892236575166-libfrp8ncbo5lgtc6mvpst2btfemjk69.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL0pWqbnB6culkR8_QBwimUWc-nKDqOhQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "892236575166-libfrp8ncbo5lgtc6mvpst2btfemjk69.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
